@@ -23,7 +23,7 @@ describe('home page', { tags: ['home'] }, () => {
     const hero = screen.getByRole('link', 'Add Wholethread to Chrome').nth(0); // hero button comes first in the DOM; the bottom one repeats the label
 
     await expect(hero).toHaveAttribute('href', new RegExp(`^${storeUrl}`));
-    await expect(hero).toHaveAttribute('href', /utm_source=teamsexport\.com/);
+    await expect(hero).toHaveAttribute('href', /\?utm_source=teamsexport\.com&utm_medium=site&utm_campaign=home-hero$/);
   });
 
   test('loads every image once the page is scrolled through', async ({ browser }) => {
