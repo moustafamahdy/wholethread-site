@@ -68,7 +68,7 @@ html{scroll-behavior:smooth}
 figure.shot img:hover{transform:scale(1.015);box-shadow:0 12px 36px rgba(0,0,0,.22)}
 /* Scroll-driven reveals need animation-timeline; browsers without it show everything statically. */
 @supports (animation-timeline:view()){
-.steps li,.facts li,.faq details,.support-shot{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+.steps li,.facts li,.support-shot{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
 .steps li:nth-child(2),.facts li:nth-child(2){animation-range:entry 10% entry 70%}
 .steps li:nth-child(3),.facts li:nth-child(3){animation-range:entry 20% entry 80%}
 .facts li:nth-child(4){animation-range:entry 30% entry 90%}
@@ -95,3 +95,5 @@ tbody th{white-space:nowrap}
 .plan h3{margin-top:0}
 .plan :last-child{margin-bottom:0}
 @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){.reveal,.plan{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 50%}}}
+/* The slide-in transforms start outside the column; clip so they cannot widen the page. */
+main{overflow-x:clip}

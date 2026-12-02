@@ -44,7 +44,9 @@ The absolute canonical URLs point at `teamsexport.com`, so the `github.io` copy 
 
 ## When features become paid
 
-The site says every feature is free during launch, in two places on the home
-page ("Is Wholethread free?" and the FAQ's cost answer), and the JSON-LD
-`offers.price` is `0`. All three change the day the locking version is
-published, together with the Store listing's "Free during launch" paragraph.
+The site says the paid-later features are free during launch in these places,
+all on the home page: the hero subline, the Price cell of the extensions
+comparison table, the "What does it cost?" cards, the FAQ's cost answer, and
+the JSON-LD `offers.price` (`0`). The how-to video's end card says it too. All
+of them change the day the locking version is published, together with the
+Store listing's "Free during launch" paragraph.
