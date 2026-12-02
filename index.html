@@ -147,6 +147,46 @@
 </div>
 </div>
 
+<h2>Wholethread or Microsoft's own export?</h2>
+<p>Microsoft lets a personal account request an export of its Teams data. We ran it on 23 November 2026 and compared the result.</p>
+<div class="tablewrap reveal">
+<table>
+<thead>
+<tr><th></th><th>Wholethread</th><th>Microsoft's export</th></tr>
+</thead>
+<tbody>
+<tr><th>What you get</th><td>The one chat you pick</td><td>Every chat in the account, in one archive</td></tr>
+<tr><th>Date range</th><td>Everything, last N days, or From and To</td><td>No choice of chat or dates</td></tr>
+<tr><th>File format</th><td>HTML, plain text or JSON</td><td>JSON files inside a <code>.tar</code> archive</td></tr>
+<tr><th>Shared files and images</th><td>Saved to a folder beside the export (optional)</td><td>Links only in the chat export; media is a separate request, which we have not tested</td></tr>
+<tr><th>Voice messages</th><td>Saved as text, where Teams provides a transcript</td><td>No transcript</td></tr>
+<tr><th>Waiting time</th><td>Runs while you watch</td><td>About an hour from request to download</td></tr>
+<tr><th>Whole-account backup</th><td>No, one chat at a time</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<p>Use Microsoft's export for a backup of the whole account. Use Wholethread for one conversation you want to read, search or hand to someone.</p>
+
+<h2>How does it compare with other export extensions?</h2>
+<p>What each tool states on its own website or Chrome Web Store listing, read on 2 December 2026. "Not stated" means the page does not mention it, not that the tool cannot do it.</p>
+<div class="tablewrap reveal">
+<table>
+<thead>
+<tr><th></th><th>Wholethread</th><th>Teams Chat Exporter</th><th>Teams Message Extractor</th><th>Teams Chat Backup</th></tr>
+</thead>
+<tbody>
+<tr><th>Formats</th><td>JSON, HTML, text</td><td>JSON, CSV, HTML, TXT, PDF</td><td>CSV, HTML, ZIP</td><td>PDF, HTML, TXT</td></tr>
+<tr><th>Price</th><td>Free during launch; four features paid later</td><td>Free, open source</td><td>Not stated</td><td>One chat free; one-time Pro</td></tr>
+<tr><th>Browsers</th><td>Chrome</td><td>Edge, Chrome, Firefox</td><td>Chrome</td><td>Chrome</td></tr>
+<tr><th>Shared files</th><td>Yes</td><td>Yes</td><td>Yes</td><td>Pro</td></tr>
+<tr><th>Date range</th><td>Yes</td><td>Yes</td><td>Not stated</td><td>Not stated</td></tr>
+<tr><th>Add only new messages</th><td>Yes</td><td>Not stated</td><td>Not stated</td><td>Pro</td></tr>
+<tr><th>Voice messages as text</th><td>Yes, where Teams provides a transcript</td><td>Not stated</td><td>Not stated</td><td>Not stated</td></tr>
+<tr><th>Completeness check with gap report</th><td>Yes</td><td>Not stated</td><td>Not stated</td><td>Not stated</td></tr>
+</tbody>
+</table>
+</div>
+
 <h2>Is it private?</h2>
 <ul class="facts">
 <li><strong>No server of ours</strong></li>
@@ -163,8 +203,28 @@
 <li>Voice message text exists only where Teams generates a transcript.</li>
 </ul>
 
-<h2>Is Wholethread free?</h2>
-<p>Every feature is free during launch. Voice transcripts, attachment downloads, the completeness check and new-messages-only exports will become paid later, and the extension will say so before that happens.</p>
+<h2>What does it cost?</h2>
+<div class="plans">
+<div class="plan">
+<h3>Free</h3>
+<ul>
+<li>Export to JSON, HTML or plain text</li>
+<li>One-to-one and group chats</li>
+<li>Date range and last N days</li>
+<li>Fast export on personal Teams</li>
+</ul>
+</div>
+<div class="plan">
+<h3>Free during launch, paid later</h3>
+<ul>
+<li>Voice messages as text</li>
+<li>Attachment downloads</li>
+<li>Completeness check</li>
+<li>New-messages-only exports</li>
+</ul>
+<p class="sub">A one-time price will be announced in the extension before anything changes.</p>
+</div>
+</div>
 
 <h2>Frequently asked questions</h2>
 <div class="faq">

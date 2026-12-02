@@ -85,3 +85,11 @@ figure.shot img:hover{transform:scale(1.015);box-shadow:0 12px 36px rgba(0,0,0,.
 @media print{.faq details::details-content{content-visibility:visible;block-size:auto;opacity:1}}
 figure.shot video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.6rem;box-shadow:0 6px 24px rgba(0,0,0,.12);background:#000}
 figcaption{color:var(--muted);font-size:.9rem;margin-top:.5rem}
+.wide .tablewrap{max-width:none}
+.wide td:nth-child(2){background:color-mix(in srgb,var(--accent) 9%,transparent)}
+tbody th{white-space:nowrap}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin:0 0 1rem}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:.6rem;padding:1rem 1.25rem}
+.plan h3{margin-top:0}
+.plan :last-child{margin-bottom:0}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){.reveal,.plan{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 50%}}}
