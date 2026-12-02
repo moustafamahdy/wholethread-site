@@ -51,8 +51,11 @@ computer. There is no account, no analytics, no telemetry, and no backend.</p>
 (personal Teams only, <code>teams.live.com</code>) sends read-only requests from your
 browser to Microsoft Teams' own chat service, described below. Nothing is sent
 to us or to any third party.</p>
+<p class="sub">Each section below opens when you click it.</p>
 
-<h2>What the extension accesses</h2>
+<div class="faq policy">
+<details id="what-the-extension-accesses">
+<summary><h2>What the extension accesses</h2></summary>
 <p>When you are on <code>teams.live.com</code> or <code>teams.microsoft.com</code> and you click
 <strong>Export</strong>, the extension reads the conversation that is already displayed on
 the page — sender names, message text, timestamps, and the names of shared
@@ -78,8 +81,9 @@ attachment it clicked does it look at a download's name, address and referring
 page, to recognise that Teams file; any other download keeps the name the browser
 gave it and nothing about it is stored. A download from another Teams tab that
 looks the same in that moment could be filed with the export.</p>
-
-<h2>What it does with that data</h2>
+</details>
+<details id="what-it-does-with-that-data">
+<summary><h2>What it does with that data</h2></summary>
 <p>It writes the assembled conversation to a file in your computer's Downloads
 folder, in the format you chose (JSON, HTML, or plain text), with any
 attachments in a folder next to it. Those files belong to you and stay on your
@@ -90,8 +94,9 @@ export requests described below. It requests four browser permissions,
 <code>downloads</code>, <code>offscreen</code>, <code>storage</code> and <code>webRequest</code>, plus access to
 <code>teams.live.com</code>, used to save files, to keep the small records described
 below, and to support Fast export.</p>
-
-<h2>Fast export and the network</h2>
+</details>
+<details id="fast-export-and-the-network">
+<summary><h2>Fast export and the network</h2></summary>
 <p>Fast export is a checkbox, off by default, and works on <code>teams.live.com</code> only.
 When you tick it and press Export:</p>
 <ul>
@@ -113,8 +118,9 @@ back to that Teams service.</li>
 <li>Nothing is sent to us or to any third party.</li>
 </ul>
 <p>Attachments and voice transcripts are not collected in a Fast export.</p>
-
-<h2>What it stores</h2>
+</details>
+<details id="what-it-stores">
+<summary><h2>What it stores</h2></summary>
 <p>Two small records per conversation, in your browser's local storage for the
 Teams site. Both are keyed by a shortened form of the conversation's name and a
 hash of its full name. Fast export keys them by the conversation's internal id
@@ -147,16 +153,18 @@ deletes it.</p>
 and number of days (no chat content): whether the panel was set to Everything,
 Last N days or Custom, and what N was. It lets the panel open the way you left
 it. It stays on your computer until you remove the extension, which deletes it.</p>
-
-<h2>What it sends to us</h2>
+</details>
+<details id="what-it-sends-to-us">
+<summary><h2>What it sends to us</h2></summary>
 <p>Nothing. There is no "us" in a technical sense — no server, no database, no
 collection endpoint. The authors of this extension never see your
 conversations, because the extension sends nothing to them. Fast export
 requests go to Microsoft Teams, not to us.</p>
 <p>When you uninstall the extension, Chrome opens a page on <code>teamsexport.com/uninstall/</code>.
 The extension sends no data with that request. The page has no analytics. Like any web page, it is served by hosts (GitHub Pages, with Cloudflare in front) that receive the usual request details, such as your IP address and browser version.</p>
-
-<h2>Your responsibility for the exported file</h2>
+</details>
+<details id="your-responsibility-for-the-exported-file">
+<summary><h2>Your responsibility for the exported file</h2></summary>
 <p>The file the extension creates contains the conversation as far as it was
 exported, including anything the other participants wrote and the names of any files they shared,
 and, if you chose them, the attachments and voice transcripts that were
@@ -164,8 +172,9 @@ saved. Any that could not be saved are counted in the export instead.
 Treat it with the same care as the conversation itself: store it somewhere
 appropriate, and do not share it more widely than the participants would
 expect.</p>
-
-<h2>Permissions, explained</h2>
+</details>
+<details id="permissions-explained">
+<summary><h2>Permissions, explained</h2></summary>
 <div class="tablewrap">
 <table>
 <thead>
@@ -181,17 +190,22 @@ expect.</p>
 </table>
 </div>
 <p>No other permission is requested.</p>
-
-<h2>Changes</h2>
+</details>
+<details id="changes">
+<summary><h2>Changes</h2></summary>
 <p>If this policy changes, the updated version will be published at the same
 address, with a new date at the top.</p>
-
-<h2>Contact</h2>
+</details>
+<details id="contact">
+<summary><h2>Contact</h2></summary>
 <p>Questions about this policy can be directed to the extension's publisher
 through the Chrome Web Store listing.</p>
-
-<h2>This website</h2>
+</details>
+<details id="this-website">
+<summary><h2>This website</h2></summary>
 <p>This website itself uses no cookies, no analytics and no third-party scripts. It is hosted on GitHub Pages, whose own logs are governed by <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+</details>
+</div>
 </div>
 </main>
 <footer class="site">

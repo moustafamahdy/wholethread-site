@@ -79,3 +79,7 @@ figure.shot img:hover{transform:scale(1.015);box-shadow:0 12px 36px rgba(0,0,0,.
 .faq details[open]::details-content{block-size:auto;opacity:1}
 }
 }
+.policy summary h2{display:inline;font-size:1.15rem;margin:0}
+.policy details>:last-child{margin-bottom:1rem}
+.sub{color:var(--muted)}
+@media print{.faq details::details-content{content-visibility:visible;block-size:auto;opacity:1}}
