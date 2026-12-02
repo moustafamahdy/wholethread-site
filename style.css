@@ -83,3 +83,5 @@ figure.shot img:hover{transform:scale(1.015);box-shadow:0 12px 36px rgba(0,0,0,.
 .policy details>:last-child{margin-bottom:1rem}
 .sub{color:var(--muted)}
 @media print{.faq details::details-content{content-visibility:visible;block-size:auto;opacity:1}}
+figure.shot video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.6rem;box-shadow:0 6px 24px rgba(0,0,0,.12);background:#000}
+figcaption{color:var(--muted);font-size:.9rem;margin-top:.5rem}
