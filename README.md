@@ -1,11 +1,11 @@
 # Wholethread site
 
-Static website for the Wholethread Chrome extension: landing page, privacy policy, support. Plain HTML and one CSS file. No build step, no JavaScript, no external requests.
+Static website for the Wholethread Chrome extension: landing page, privacy policy, support. Plain HTML and one CSS file. No build step, no external requests. The only JavaScript is `video.js`, a first-party script that plays the home page video while it is on screen; the privacy page promises no third-party scripts, so never add one.
 
 ## Layout
 
 - `index.html`, `support/index.html`, `privacy/index.html`, `404.html`
-- `style.css`, `icons/`, `favicon-16.png`, `favicon-48.png`, `favicon.ico`, `og.png`
+- `style.css`, `video.js`, `img/`, `video/`, `icons/`, `favicon-16.png`, `favicon-48.png`, `favicon.ico`, `og.png`
 - `llms.txt`, `a9d49930f7405a7eb80ac2722f73bdde.txt` (IndexNow key file)
 - `robots.txt`, `sitemap.xml`, `.nojekyll`
 - `CNAME` (holds `teamsexport.com`)
