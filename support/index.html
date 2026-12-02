@@ -49,6 +49,9 @@
 <h2>Troubleshooting</h2>
 <h3>The Export button does not appear</h3>
 <p>Wholethread works with Teams on the web only, at teams.microsoft.com or teams.live.com. The Teams desktop app is not supported. Open the conversation in Chrome and reload the page.</p>
+<figure class="shot support-shot">
+<img src="../img/teams-chat-export-panel-1x.png" srcset="../img/teams-chat-export-panel-1x.png 1x, ../img/teams-chat-export-panel.png 2x" width="1280" height="800" loading="lazy" alt="The Wholethread panel at the top right of a chat page, with the Export Chat button.">
+</figure>
 <h3>The export stops or pauses</h3>
 <p>Keep the Teams tab visible while an export runs. Teams does not load messages while its tab is hidden, so switching to another tab or minimising the window can stall the export. Bring the tab back to the front and the export can continue.</p>
 <h3>Attachments do not download</h3>
@@ -57,9 +60,15 @@
 <p>Wholethread copies the transcription that Teams itself provides for each voice message. It does not do its own speech recognition. If Teams has no transcript for a message, the export says so.</p>
 <h3>I am not sure the whole chat was exported</h3>
 <p>The completeness check in the export says whether the start of the chat was reached, and flags breaks in the crawl and long date gaps. Attachments and voice transcripts that could not be saved are counted separately. You can set a From and To date to export a smaller range, and a repeat run can add only new messages.</p>
+<figure class="shot support-shot">
+<img src="../img/teams-chat-export-completeness-1x.png" srcset="../img/teams-chat-export-completeness-1x.png 1x, ../img/teams-chat-export-completeness.png 2x" width="1280" height="800" loading="lazy" alt="The result card after an export, with rows for messages, date gaps and completeness.">
+</figure>
 
 <h2>Where is my export?</h2>
 <p>In your Downloads folder, in the format you chose (JSON, HTML or plain text). Attachments, if you chose them, are in a folder beside it at <code>Downloads/TeamsExport_&lt;chat&gt;_&lt;date&gt;/attachments</code>.</p>
+<figure class="shot support-shot">
+<img src="../img/teams-chat-export-html-1x.png" srcset="../img/teams-chat-export-html-1x.png 1x, ../img/teams-chat-export-html.png 2x" width="1280" height="800" loading="lazy" alt="An exported chat opened as an HTML file: a summary header, a search box and the messages with sender and time.">
+</figure>
 
 <h2>Is my data sent anywhere?</h2>
 <p>No. See the <a href="../privacy/">privacy policy</a>.</p>

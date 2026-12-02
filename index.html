@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Export a Microsoft Teams Chat | Wholethread</title>
-<meta name="description" content="Wholethread is a Chrome extension that exports a Microsoft Teams chat on the web to JSON, HTML or plain text, with files and voice transcripts.">
+<meta name="description" content="Wholethread is a Chrome extension that exports a Microsoft Teams one-to-one or group chat on the web to JSON, HTML or plain text, with files and voice transcripts.">
 <link rel="canonical" href="https://teamsexport.com/">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wholethread">
 <meta property="og:title" content="Export a Microsoft Teams Chat | Wholethread">
-<meta property="og:description" content="Wholethread is a Chrome extension that exports a Microsoft Teams chat on the web to JSON, HTML or plain text, with files and voice transcripts.">
+<meta property="og:description" content="Wholethread is a Chrome extension that exports a Microsoft Teams one-to-one or group chat on the web to JSON, HTML or plain text, with files and voice transcripts.">
 <meta property="og:url" content="https://teamsexport.com/">
 <meta property="og:image" content="https://teamsexport.com/og.png">
 <meta property="og:image:width" content="1200">
@@ -22,14 +22,14 @@
 <meta property="og:image:alt" content="Wholethread: export a Microsoft Teams chat to JSON, HTML or plain text">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Export a Microsoft Teams Chat | Wholethread">
-<meta name="twitter:description" content="Wholethread is a Chrome extension that exports a Microsoft Teams chat on the web to JSON, HTML or plain text, with files and voice transcripts.">
+<meta name="twitter:description" content="Wholethread is a Chrome extension that exports a Microsoft Teams one-to-one or group chat on the web to JSON, HTML or plain text, with files and voice transcripts.">
 <meta name="twitter:image" content="https://teamsexport.com/og.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Wholethread",
-  "alternateName": "Wholethread — Chat History Export",
+  "alternateName": "Wholethread – Teams Chat Export",
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "Chrome",
   "description": "A Chrome extension that exports a Microsoft Teams conversation open in the browser as JSON, HTML or plain text.",
@@ -63,7 +63,7 @@
 </head>
 <body>
 <header class="site">
-<div class="wrap">
+<div class="wrap wide">
 <a class="brand" href="./"><img src="icons/icon48.png" width="32" height="32" alt="">Wholethread</a>
 <nav aria-label="Main">
 <ul>
@@ -75,72 +75,218 @@
 </div>
 </header>
 <main>
-<div class="wrap">
+<div class="wrap wide">
+<section class="hero">
 <h1>Export a Microsoft Teams chat to JSON, HTML or text</h1>
-<p class="lead">To export a Microsoft Teams chat, open the conversation in Teams on the web (teams.microsoft.com or teams.live.com), install the Wholethread extension for Chrome, click Export, and choose JSON, HTML or plain text. The file is saved to your Downloads folder.</p>
-<p><a class="btn" href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn">Add Wholethread to Chrome</a></p>
-<p>Wholethread runs entirely in your browser. It has no server, no account and no analytics, and it makes no network requests of its own.</p>
-
-<h2>What does Wholethread save?</h2>
-<p>Wholethread saves the Microsoft Teams conversation that is open in your browser. Exported messages stay in order, with sender and time where Teams shows them. Check the export's completeness result, and its attachment and transcript counts, before treating it as a complete record. A reply is saved together with the message it quotes.</p>
-<ul>
-<li><strong>Formats:</strong> JSON, HTML or plain text.</li>
-<li><strong>Shared files and images (optional):</strong> downloaded into a folder beside the export, at <code>Downloads/TeamsExport_&lt;chat&gt;_&lt;date&gt;/attachments</code>. The default limits are 500 MB per file and 1,000 MB per export, and you can change them in the panel.</li>
-<li><strong>Voice messages as text (optional):</strong> the extension opens the transcription that Teams itself provides for each voice message and saves the words. Wholethread does not do its own speech recognition. If Teams has no transcript for a message, the export says so.</li>
-<li><strong>Completeness check:</strong> the export reports whether the start of the chat was reached, and flags breaks in the crawl and long date gaps. Attachments and voice transcripts that could not be saved are counted separately.</li>
-<li><strong>Date range and repeat runs:</strong> choose a From and To date, and let a repeat run add only the new messages.</li>
-</ul>
+<p class="lead">Wholethread is a Chrome extension. Open a one-to-one or group chat in Teams on the web, press Export, and keep the conversation as a file.</p>
+<p><a class="btn" href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=home-hero">Add Wholethread to Chrome</a> <span class="sub">Free during launch. No account.</span></p>
+<figure class="shot">
+<img src="img/teams-chat-export-panel-1x.png" srcset="img/teams-chat-export-panel-1x.png 1x, img/teams-chat-export-panel.png 2x" width="1280" height="800" alt="The Wholethread export panel open beside a chat: export format set to HTML, a Fast export checkbox, date range choices Everything, Last N days and Custom, and an Export Chat button.">
+</figure>
+</section>
 
 <h2>How do I use it?</h2>
-<ol>
-<li>Install Wholethread from the Chrome Web Store.</li>
-<li>Open the conversation you want in Teams on the web.</li>
-<li>Click Export, pick a format and any options, and keep the Teams tab visible until the file is saved to your Downloads folder.</li>
+<ol class="steps">
+<li>
+<svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><rect x="6" y="10" width="36" height="28" rx="4"/><path d="M6 18h36"/><path d="M24 23v9m-4.5-4.5h9"/></svg>
+<strong>Install</strong>
+<span>Add Wholethread from the Chrome Web Store.</span>
+</li>
+<li>
+<svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M8 10h32a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H22l-9 7v-7H8a2 2 0 0 1-2-2V12a2 2 0 0 1 2-2z"/><path d="M14 18h20M14 24h12"/></svg>
+<strong>Open the chat</strong>
+<span>One-to-one or group, in Teams on the web: teams.microsoft.com or teams.live.com.</span>
+</li>
+<li>
+<svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M24 6v22m-8-8 8 8 8-8"/><path d="M8 32v6a2 2 0 0 0 2 2h28a2 2 0 0 0 2-2v-6"/></svg>
+<strong>Press Export</strong>
+<span>Pick a format. The file lands in your Downloads folder.</span>
+</li>
 </ol>
 
+<h2>Watch how it works</h2>
+<figure class="shot">
+<video controls muted playsinline loop preload="metadata" data-autoplay-on-scroll width="1280" height="800" poster="video/wholethread-how-to-poster.png">
+<source src="video/wholethread-how-to.mp4" type="video/mp4">
+<a href="video/wholethread-how-to.mp4">Download the how-to video (MP4)</a>
+</video>
+<figcaption>A demo with sample chats: exporting a one-to-one chat, then a group chat. No sound.</figcaption>
+</figure>
+
+<h2>What does Wholethread save?</h2>
+<div class="feature">
+<figure class="shot">
+<img src="img/teams-chat-export-formats-1x.png" srcset="img/teams-chat-export-formats-1x.png 1x, img/teams-chat-export-formats.png 2x" width="1280" height="800" loading="lazy" alt="The same exported chat shown three ways: as a styled HTML page, as plain text and as JSON, each with sender, time and message text.">
+</figure>
+<div>
+<h3>One chat, three formats</h3>
+<p>HTML to read, plain text to search, JSON for scripts and other tools. Messages stay in order with sender and time, and a reply is saved with the message it quotes.</p>
+</div>
+</div>
+<div class="feature">
+<figure class="shot">
+<img src="img/teams-chat-export-completeness-1x.png" srcset="img/teams-chat-export-completeness-1x.png 1x, img/teams-chat-export-completeness.png 2x" width="1280" height="800" loading="lazy" alt="The result card after an export: file saved, window requested Whole chat, 12 messages, date gaps None, completeness Complete.">
+</figure>
+<div>
+<h3>A completeness check</h3>
+<p>The export says whether it reached the start of the chat, and flags breaks and long date gaps. Files and transcripts it could not save are counted separately.</p>
+</div>
+</div>
+<div class="feature tall">
+<figure class="shot">
+<img src="img/teams-chat-export-options-1x.png" srcset="img/teams-chat-export-options-1x.png 1x, img/teams-chat-export-options.png 2x" width="360" height="870" loading="lazy" alt="The panel with more options open: Last N days set to 14, Transcribe voice messages and Download attachments ticked, and size limits of 500 MB per file and 1,000 MB in total.">
+</figure>
+<div>
+<h3>Options you choose</h3>
+<ul>
+<li><strong>Files and images</strong>, downloaded into a folder beside the export.</li>
+<li><strong>Voice messages as text</strong>, where Teams provides a transcript.</li>
+<li><strong>Date range</strong>: everything, the last N days, or From and To dates. A repeat run adds only new messages.</li>
+<li><strong>Fast export</strong> (personal Teams): reads the chat from Teams' own chat service instead of scrolling, so long chats finish in minutes.</li>
+</ul>
+</div>
+</div>
+
+<h2>Wholethread or Microsoft's own export?</h2>
+<p>Microsoft lets a personal account request an export of its Teams data. We ran it on 23 November 2026 and compared the result.</p>
+<div class="tablewrap reveal">
+<table>
+<thead>
+<tr><th></th><th>Wholethread</th><th>Microsoft's export</th></tr>
+</thead>
+<tbody>
+<tr><th>What you get</th><td>The one chat you pick</td><td>Every chat in the account, in one archive</td></tr>
+<tr><th>Date range</th><td>Everything, last N days, or From and To</td><td>No choice of chat or dates</td></tr>
+<tr><th>File format</th><td>HTML, plain text or JSON</td><td>JSON files inside a <code>.tar</code> archive</td></tr>
+<tr><th>Shared files and images</th><td>Saved to a folder beside the export (optional)</td><td>Links only in the chat export; media is a separate request, which we have not tested</td></tr>
+<tr><th>Voice messages</th><td>Saved as text, where Teams provides a transcript</td><td>No transcript</td></tr>
+<tr><th>Waiting time</th><td>Runs while you watch</td><td>About an hour from request to download</td></tr>
+<tr><th>Whole-account backup</th><td>No, one chat at a time</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<p>Use Microsoft's export for a backup of the whole account. Use Wholethread for one conversation you want to read, search or hand to someone.</p>
+
+<h2>How does it compare with other export extensions?</h2>
+<p>What each tool states on its own website or Chrome Web Store listing, read on 2 December 2026. "Not stated" means the page does not mention it, not that the tool cannot do it.</p>
+<div class="tablewrap reveal">
+<table>
+<thead>
+<tr><th></th><th>Wholethread</th><th>Teams Chat Exporter</th><th>Teams Message Extractor</th><th>Teams Chat Backup</th></tr>
+</thead>
+<tbody>
+<tr><th>Formats</th><td>JSON, HTML, text</td><td>JSON, CSV, HTML, TXT, PDF</td><td>CSV, HTML, ZIP</td><td>PDF, HTML, TXT</td></tr>
+<tr><th>Price</th><td>Free during launch; four features paid later</td><td>Free, open source</td><td>Not stated</td><td>One chat free; one-time Pro</td></tr>
+<tr><th>Browsers</th><td>Chrome</td><td>Edge, Chrome, Firefox</td><td>Chrome</td><td>Chrome</td></tr>
+<tr><th>Shared files</th><td>Yes</td><td>Yes</td><td>Yes</td><td>Pro</td></tr>
+<tr><th>Date range</th><td>Yes</td><td>Yes</td><td>Not stated</td><td>Not stated</td></tr>
+<tr><th>Add only new messages</th><td>Yes</td><td>Not stated</td><td>Not stated</td><td>Pro</td></tr>
+<tr><th>Voice messages as text</th><td>Yes, where Teams provides a transcript</td><td>Not stated</td><td>Not stated</td><td>Not stated</td></tr>
+<tr><th>Completeness check with gap report</th><td>Yes</td><td>Not stated</td><td>Not stated</td><td>Not stated</td></tr>
+</tbody>
+</table>
+</div>
+
 <h2>Is it private?</h2>
-<p>Yes. Everything happens inside your own browser, on your own computer. The extension has no server, needs no account, and has no analytics or telemetry. The files it creates go only to your Downloads folder. Read the full <a href="privacy/">privacy policy</a>.</p>
+<ul class="facts">
+<li><strong>No server of ours</strong></li>
+<li><strong>No account</strong></li>
+<li><strong>No analytics</strong></li>
+<li><strong>Files go to Downloads only</strong></li>
+</ul>
+<p>Everything happens in your browser. A normal export makes no network requests. Fast export, when you tick it, asks Microsoft Teams' own chat service for the open chat, using your own session. Nothing goes to us or to anyone else. Read the <a href="privacy/">privacy policy</a>.</p>
 
 <h2>What does it not do?</h2>
 <ul>
-<li>It works on Teams on the web only. The Teams desktop app is not supported.</li>
+<li>It works on Teams on the web only, at teams.microsoft.com and teams.live.com. The desktop app is not supported.</li>
 <li>Teams must stay open in a visible browser tab while an export runs.</li>
 <li>Voice message text exists only where Teams generates a transcript.</li>
-<li>It runs only on teams.microsoft.com and teams.live.com.</li>
 </ul>
 
-<h2>Is Wholethread free?</h2>
-<p>Every feature is free during launch. Voice transcripts, attachment downloads, the completeness check and new-messages-only exports will become paid later, and the extension will say so before that happens.</p>
+<h2>What does it cost?</h2>
+<div class="plans">
+<div class="plan">
+<h3>Free</h3>
+<ul>
+<li>Export to JSON, HTML or plain text</li>
+<li>One-to-one and group chats</li>
+<li>Date range and last N days</li>
+<li>Fast export on personal Teams</li>
+</ul>
+</div>
+<div class="plan">
+<h3>Free during launch, paid later</h3>
+<ul>
+<li>Voice messages as text</li>
+<li>Attachment downloads</li>
+<li>Completeness check</li>
+<li>New-messages-only exports</li>
+</ul>
+<p class="sub">A one-time price will be announced in the extension before anything changes.</p>
+</div>
+</div>
 
 <h2>Frequently asked questions</h2>
-<h3>How do I export a Microsoft Teams chat?</h3>
-<p>Open the chat in Teams on the web, click Export in the Wholethread panel, choose JSON, HTML or plain text, and wait for the file to appear in your Downloads folder.</p>
-<h3>Can I export a Teams chat to a file I can read or search?</h3>
+<div class="faq">
+<details>
+<summary>How do I export a Microsoft Teams chat?</summary>
+<p>Open the chat in Teams on the web (teams.microsoft.com or teams.live.com), click Export in the Wholethread panel, choose JSON, HTML or plain text, and wait for the file to appear in your Downloads folder.</p>
+</details>
+<details>
+<summary>Can I export group chats as well as one-to-one chats?</summary>
+<p>Yes. Wholethread exports the conversation you have open, whether it is a one-to-one chat or a group chat. Each message keeps its sender and time where Teams shows them.</p>
+</details>
+<details>
+<summary>Can I export a Teams chat to a file I can read or search?</summary>
 <p>Yes. HTML opens in any browser, plain text opens in any editor, and JSON suits scripts and other tools. Exported messages keep their sender and time where Teams shows them.</p>
-<h3>Can I save Teams attachments and images too?</h3>
-<p>Yes, if you tick the option. Shared files and images are downloaded into an attachments folder beside the export. The default limits are 500 MB per file and 1,000 MB per export.</p>
-<h3>Can I turn Teams voice messages into text?</h3>
-<p>Yes, where Teams provides a transcript. Wholethread copies the transcription that Teams shows for each voice message. It does not transcribe audio itself, and the export says so when Teams has no transcript.</p>
-<h3>Does it work with the Teams desktop app?</h3>
+</details>
+<details>
+<summary>Can I save Teams attachments and images too?</summary>
+<p>Yes, if you tick the option. Shared files and images are downloaded into a folder beside the export, at <code>Downloads/TeamsExport_&lt;chat&gt;_&lt;date&gt;/attachments</code>. The default limits are 500 MB per file and 1,000 MB per export, and you can change them in the panel. Attachments are not collected in a Fast export.</p>
+</details>
+<details>
+<summary>Can I turn Teams voice messages into text?</summary>
+<p>Yes, where Teams provides a transcript. Wholethread copies the transcription that Teams shows for each voice message. It does not do its own speech recognition, and the export says so when Teams has no transcript. Voice transcripts are not collected in a Fast export.</p>
+</details>
+<details>
+<summary>What is Fast export?</summary>
+<p>An optional checkbox, off by default, for personal Teams at teams.live.com. Instead of scrolling the page, the extension asks Teams' own chat service for the messages of the chat you have open, so long chats finish in minutes. The <a href="privacy/">privacy policy</a> describes the requests it makes.</p>
+</details>
+<details>
+<summary>Does it work with the Teams desktop app?</summary>
 <p>No. Wholethread works with Microsoft Teams in the browser only, at teams.microsoft.com or teams.live.com.</p>
-<h3>How do I know the whole chat was exported?</h3>
-<p>Wholethread runs a completeness check. It reports whether the start of the chat was reached, and flags breaks in the crawl and long date gaps. Attachments and voice transcripts that could not be saved are counted separately, so check both.</p>
-<h3>Can I export only part of a chat?</h3>
-<p>Yes. Set a From and To date to export a range. A repeat run can add only the messages that are new since the last export.</p>
-<h3>Does my chat leave my computer?</h3>
-<p>No. The extension has no server and makes no network requests of its own. The export goes to your Downloads folder only.</p>
-<h3>How much does it cost?</h3>
+</details>
+<details>
+<summary>How do I know the whole chat was exported?</summary>
+<p>Wholethread runs a completeness check. It reports whether the start of the chat was reached, and flags breaks in the crawl and long date gaps. Attachments and voice transcripts that could not be saved are counted separately, so check both before treating the export as a complete record.</p>
+</details>
+<details>
+<summary>Can I export only part of a chat?</summary>
+<p>Yes. Choose the last N days, or set a From and To date. A repeat run can add only the messages that are new since the last export.</p>
+</details>
+<details>
+<summary>Does my chat leave my computer?</summary>
+<p>No. The extension has no server of ours and sends your conversation nowhere. A normal export makes no network requests; Fast export sends read-only requests from your browser to Microsoft Teams' own chat service. The export goes to your Downloads folder only.</p>
+</details>
+<details>
+<summary>How much does it cost?</summary>
 <p>Every feature is free during launch. Voice transcripts, attachment downloads, the completeness check and new-messages-only exports will become paid later, and the extension will say so before that happens.</p>
-<h3>Where do I get help?</h3>
+</details>
+<details>
+<summary>Where do I get help?</summary>
 <p>See the <a href="support/">support page</a>.</p>
-<p><a class="btn" href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn">Add Wholethread to Chrome</a></p>
+</details>
+</div>
+<p class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=home-bottom">Add Wholethread to Chrome</a></p>
 </div>
 </main>
 <footer class="site">
-<div class="wrap">
+<div class="wrap wide">
 <p>Wholethread is not affiliated with or endorsed by Microsoft. Microsoft Teams is a trademark of the Microsoft group of companies.</p>
-<p><a href="privacy/">Privacy policy</a> &middot; <a href="support/">Support</a> &middot; <a href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn">Chrome Web Store</a></p>
+<p><a href="privacy/">Privacy policy</a> &middot; <a href="support/">Support</a> &middot; <a href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=home-footer">Chrome Web Store</a></p>
 </div>
 </footer>
+<script src="video.js" defer></script>
+<script src="print.js" defer></script>
 </body>
 </html>

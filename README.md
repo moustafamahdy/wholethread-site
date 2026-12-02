@@ -1,11 +1,11 @@
 # Wholethread site
 
-Static website for the Wholethread Chrome extension: landing page, privacy policy, support. Plain HTML and one CSS file. No build step, no JavaScript, no external requests.
+Static website for the Wholethread Chrome extension: landing page, privacy policy, support. Plain HTML and one CSS file. No build step, no external requests. The only JavaScript is two small first-party scripts: `video.js` plays the home page video while it is on screen, and `print.js` opens the collapsed sections for printing. The privacy page promises no third-party scripts, so never add one.
 
 ## Layout
 
 - `index.html`, `support/index.html`, `privacy/index.html`, `404.html`
-- `style.css`, `icons/`, `favicon-16.png`, `favicon-48.png`, `favicon.ico`, `og.png`
+- `style.css`, `video.js`, `print.js`, `img/`, `video/`, `icons/`, `favicon-16.png`, `favicon-48.png`, `favicon.ico`, `og.png`
 - `llms.txt`, `a9d49930f7405a7eb80ac2722f73bdde.txt` (IndexNow key file)
 - `robots.txt`, `sitemap.xml`, `.nojekyll`
 - `CNAME` (holds `teamsexport.com`)
@@ -44,7 +44,9 @@ The absolute canonical URLs point at `teamsexport.com`, so the `github.io` copy 
 
 ## When features become paid
 
-The site says every feature is free during launch, in two places on the home
-page ("Is Wholethread free?" and the FAQ's cost answer), and the JSON-LD
-`offers.price` is `0`. All three change the day the locking version is
-published, together with the Store listing's "Free during launch" paragraph.
+The site says the paid-later features are free during launch in these places,
+all on the home page: the hero subline, the Price cell of the extensions
+comparison table, the "What does it cost?" cards, the FAQ's cost answer, and
+the JSON-LD `offers.price` (`0`). The how-to video's end card says it too. All
+of them change the day the locking version is published, together with the
+Store listing's "Free during launch" paragraph.
