@@ -5,7 +5,8 @@
   if (!video || !('IntersectionObserver' in window)) return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   new IntersectionObserver(function (entries) {
-    if (entries[0].isIntersecting) {
+    /* Browsers disagree on isIntersecting below the threshold, so compare the ratio itself. */
+    if (entries[0].intersectionRatio >= 0.5) {
       /* play() rejects when the browser blocks autoplay; the controls remain usable. */
       video.play().catch(function () {});
     } else {

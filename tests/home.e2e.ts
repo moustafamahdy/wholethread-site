@@ -69,6 +69,19 @@ describe('home page', { tags: ['home'] }, () => {
 
       await expect.poll(() => browser.evaluate(state)).toMatchObject({ paused: true });
     });
+
+    test('pauses when less than half of it is still on screen', async ({ browser }) => {
+      await browser.evaluate(() => { document.querySelector('video')!.scrollIntoView({ block: 'center', behavior: 'instant' }); return null; });
+      await expect.poll(() => browser.evaluate(state)).toMatchObject({ paused: false });
+
+      await browser.evaluate(() => {
+        const box = document.querySelector('video')!.getBoundingClientRect();
+        window.scrollBy({ top: box.top - window.innerHeight + box.height * 0.25, behavior: 'instant' });
+        return null;
+      });
+
+      await expect.poll(() => browser.evaluate(state)).toMatchObject({ paused: true });
+    });
   });
 
   test('has both comparison tables', async ({ screen }) => {

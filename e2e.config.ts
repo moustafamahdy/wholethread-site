@@ -6,6 +6,11 @@ import type { E2EConfig } from 'e2e';
 import { chatgpt } from 'e2e/oauth/chatgpt';
 import { web } from '@e2e-dev/web';
 
+const appUrl = process.env.E2E_APP_URL ?? 'http://127.0.0.1:8792';
+if (!['127.0.0.1', 'localhost'].includes(new URL(appUrl).hostname)) {
+  throw new Error(`E2E_APP_URL must be a local address, got ${appUrl}`);
+}
+
 export default {
   tests: 'tests/**/*.e2e.ts',
   // python's http.server resets connections when several browsers load the page at once.
@@ -19,7 +24,7 @@ export default {
   targets: [{
     engine: web(),
     app: {
-      url: process.env.E2E_APP_URL ?? 'http://127.0.0.1:8792',
+      url: appUrl,
       command: {
         executable: 'python3',
         args: ['-m', 'http.server', '8792', '--bind', '127.0.0.1'],
