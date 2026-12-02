@@ -27,7 +27,7 @@ export default {
       url: appUrl,
       command: {
         executable: 'python3',
-        args: ['-m', 'http.server', '8792', '--bind', '127.0.0.1'],
+        args: ['-m', 'http.server', new URL(appUrl).port || '80', '--bind', '127.0.0.1'],
         reuseExisting: true,
         log: '.e2e/logs/app.log',
       },

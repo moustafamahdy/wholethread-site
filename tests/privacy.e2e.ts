@@ -33,4 +33,17 @@ describe('privacy policy', { tags: ['privacy'] }, () => {
     await expect(screen.getByRole('table')).toBeVisible();
     await expect(screen.getByRole('columnheader', 'Permission')).toBeVisible();
   });
+
+  test('opens every section for printing and closes them again afterwards', async ({ app, browser, screen }) => {
+    const closed = () => document.querySelectorAll('details:not([open])').length;
+    await app.open('/privacy/');
+    await screen.getByRole('heading', 'Summary').waitFor();
+    expect(await browser.evaluate(closed)).toBe(10);
+
+    await browser.evaluate(() => { window.dispatchEvent(new Event('beforeprint')); return null; });
+    expect(await browser.evaluate(closed)).toBe(0);
+
+    await browser.evaluate(() => { window.dispatchEvent(new Event('afterprint')); return null; });
+    expect(await browser.evaluate(closed)).toBe(10);
+  });
 });
