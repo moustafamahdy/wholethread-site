@@ -14,6 +14,7 @@
 - [Wholethread](https://teamsexport.com/): what the extension saves, how to use it, its limits and frequently asked questions.
 - [Support](https://teamsexport.com/support/): help with Teams on the web only, keeping the tab visible, attachment download settings and voice transcripts.
 - [Privacy](https://teamsexport.com/privacy/): no server, no account, no analytics; your export stays in your browser and your Downloads folder.
+- [Guides](https://teamsexport.com/guides/): how-to guides for exporting and reading Microsoft Teams chats.
 - [Export a Teams chat to PDF](https://teamsexport.com/export-teams-chat-to-pdf/): export the chat as HTML, open it in Chrome, then Print and Save as PDF.
 - [Export a personal Teams chat](https://teamsexport.com/export-personal-teams-chat/): steps for personal Teams at teams.live.com, including Fast export for long chats.
 - [What is in Microsoft's Teams export file](https://teamsexport.com/microsoft-teams-chat-export-file/): the .tar archive of a personal account export and how it differs from Wholethread.
