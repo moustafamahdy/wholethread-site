@@ -84,6 +84,14 @@ describe('home page', { tags: ['home'] }, () => {
     });
   });
 
+  test('lists the three guides in the footer', async ({ screen }) => {
+    const footer = screen.getByRole('contentinfo');
+
+    await expect(footer.getByRole('link', 'Teams chat to PDF')).toHaveAttribute('href', 'export-teams-chat-to-pdf/');
+    await expect(footer.getByRole('link', 'Personal Teams chat')).toHaveAttribute('href', 'export-personal-teams-chat/');
+    await expect(footer.getByRole('link', "Microsoft's Teams export file")).toHaveAttribute('href', 'microsoft-teams-chat-export-file/');
+  });
+
   test('has both comparison tables', async ({ screen }) => {
     await expect(screen.getByRole('heading', "Wholethread or Microsoft's own export?")).toBeVisible();
     await expect(screen.getByRole('heading', 'How does it compare with other export extensions?')).toBeVisible();

@@ -41,7 +41,7 @@
 <main>
 <div class="wrap">
 <h1>Privacy Policy — Wholethread</h1>
-<p>Last updated: 25 November 2026</p>
+<p>Last updated: 8 December 2026</p>
 
 <h2>Summary</h2>
 <p>Wholethread does not collect, transmit, or store your data on any
@@ -49,8 +49,10 @@ server of ours. Everything it does happens inside your own browser, on your own
 computer. There is no account, no analytics, no telemetry, and no backend.</p>
 <p>A normal export makes no network requests. The optional <strong>Fast export</strong>
 (personal Teams only, <code>teams.live.com</code>) sends read-only requests from your
-browser to Microsoft Teams' own chat service, described below. Nothing is sent
-to us or to any third party.</p>
+browser to Microsoft Teams' own chat service, described below. If you also tick
+"Download images" or "Transcribe voice messages" under Fast export, it requests
+those from Microsoft's media host too (<code>*.asm.skype.com</code>). Nothing is sent to
+us or to anyone other than Microsoft.</p>
 <p class="sub">Each section below opens when you click it.</p>
 
 <div class="faq policy">
@@ -72,8 +74,9 @@ transcription</strong> for each voice message and copies the text Teams shows.
 Microsoft Teams produces that transcript; the extension sends no audio or
 text anywhere.</li>
 <li><strong>Fast export.</strong> Instead of scrolling the page, the extension asks Teams' own
-chat service for the messages of the chat you have open. See "Fast export and
-the network" below. It is off unless you tick it, and it works only on
+chat service for the messages of the chat you have open. Under Fast export
+you can also tick "Download images" and "Transcribe voice messages". See
+"Fast export and the network" below. It is off unless you tick it, and it works only on
 <code>teams.live.com</code>.</li>
 </ul>
 <p>Its page code runs only on Teams pages. The <code>downloads</code> permission does let the
@@ -93,7 +96,8 @@ attachments in a folder next to it. Those files belong to you and stay on your
 machine.</p>
 <p>A normal (scrolling) export makes no network requests, and the extension sends
 your conversation nowhere. The only network requests it can make are the Fast
-export requests described below. It requests four browser permissions,
+export requests described below, to Teams' chat service and, for images and
+voice transcripts, to Microsoft's media host. It requests four browser permissions,
 <code>downloads</code>, <code>offscreen</code>, <code>storage</code> and <code>webRequest</code>, plus access to
 <code>teams.live.com</code>, used to save files, to keep the small records described
 below, and to support Fast export.</p>
@@ -120,9 +124,28 @@ when the export ends, and the worker also drops it when that tab is closed or
 loads a new page (it notes only that a page load happened, not its address).
 It is never written to disk, logged, exported, or sent anywhere other than
 back to that Teams service.</li>
-<li>Nothing is sent to us or to any third party.</li>
+<li>Only if you tick "Download images" or "Transcribe voice messages" under Fast
+export, the browser also sends read-only GET requests to Microsoft's media
+host (<code>*.asm.skype.com</code>) for those images and voice transcripts. They use the
+cookies your Teams session already has. The Teams session header described
+above is not sent to that host. No new permission is needed.</li>
+<li>Nothing is sent to us or to anyone other than Microsoft.</li>
 </ul>
-<p>Attachments and voice transcripts are not collected in a Fast export.</p>
+<p>What Fast export saves:</p>
+<ul>
+<li>Images are saved to your Downloads folder, inside the export's <code>attachments</code>
+folder. They are saved as Microsoft serves them at full size. That can be a
+re-encoded copy, not the file the sender uploaded.</li>
+<li>Voice transcripts go into the export file. The transcript is Microsoft's own.
+Voice audio files are not saved.</li>
+<li>Documents and videos are not fetched by Fast export. A normal export
+downloads them.</li>
+<li>If Chrome's "Ask where to save each file before downloading" setting is on,
+image saving stops after the first prompt. Turn that setting off for image
+downloads.</li>
+<li>If Teams' media session has expired, images and transcripts are skipped and
+the messages are still exported. Reloading the Teams tab restores it.</li>
+</ul>
 </div>
 </details>
 <details>
@@ -168,7 +191,7 @@ it. It stays on your computer until you remove the extension, which deletes it.<
 <p>Nothing. There is no "us" in a technical sense — no server, no database, no
 collection endpoint. The authors of this extension never see your
 conversations, because the extension sends nothing to them. Fast export
-requests go to Microsoft Teams, not to us.</p>
+requests go to Microsoft, not to us.</p>
 <p>When you uninstall the extension, Chrome opens a page on <code>teamsexport.com/uninstall/</code>.
 The extension sends no data with that request. The page has no analytics. Like any web page, it is served by hosts (GitHub Pages, with Cloudflare in front) that receive the usual request details, such as your IP address and browser version.</p>
 </div>
@@ -198,7 +221,7 @@ expect.</p>
 <tr><td><code>webRequest</code></td><td>Only for Fast export, and only after you tick it, in that tab. To see the session header Teams itself sends to its own chat service, so the extension can ask that same service for the open chat's messages. It observes only requests to <code>https://teams.live.com/api/chatsvc/consumer/</code>, and does not block or change any request. The header is kept in memory only and is never stored, logged, exported or sent anywhere else.</td></tr>
 <tr><td><code>offscreen</code></td><td>The browser's background worker cannot turn text into a downloadable file, so the extension opens a hidden extension page that does only that, for the file being saved. It has no network access and does nothing else.</td></tr>
 <tr><td><code>storage</code></td><td>To keep the extension records described under "What it stores": the download note, so a stalled attachment download can still be stopped after the browser has paused the extension's background worker (session storage, never written to disk), the review-request record (local storage: a count and whether the request was shown), and your last date-range choice and number of days (local storage, no chat content).</td></tr>
-<tr><td>Access to <code>teams.live.com</code> and <code>teams.microsoft.com</code></td><td>To read the conversation you asked to export. These are the only sites the extension is allowed to run on. Access to <code>teams.live.com</code> is also what allows <code>webRequest</code> to see the chat-service header for Fast export, and what the Fast export requests are sent to.</td></tr>
+<tr><td>Access to <code>teams.live.com</code> and <code>teams.microsoft.com</code></td><td>To read the conversation you asked to export. These are the only sites the extension is allowed to run on. Access to <code>teams.live.com</code> is also what allows <code>webRequest</code> to see the chat-service header for Fast export, and what the Fast export requests are sent to. Reading images and voice transcripts from <code>*.asm.skype.com</code> needs no extra permission: those requests are made by the extension's script on the Teams page.</td></tr>
 </tbody>
 </table>
 </div>

@@ -4,7 +4,7 @@
 
 - Works on Teams on the web only (teams.microsoft.com and teams.live.com). The Teams desktop app is not supported.
 - Exports to JSON, HTML or plain text, saved to your Downloads folder.
-- Optional: download shared files and images, and save the transcript Teams provides for voice messages.
+- Optional: download shared files and images, and save the transcript Teams provides for voice messages. Fast export (personal Teams) can also download images and add Microsoft's voice transcripts, if you tick those options; those requests go to Microsoft's media host (asm.skype.com). Documents and videos need a normal export, and voice audio is not saved.
 - Reports a completeness check, and lets you choose a From and To date or add only new messages on a repeat run.
 - Every feature is free during launch.
 - Wholethread is not affiliated with or endorsed by Microsoft.
@@ -14,4 +14,7 @@
 - [Wholethread](https://teamsexport.com/): what the extension saves, how to use it, its limits and frequently asked questions.
 - [Support](https://teamsexport.com/support/): help with Teams on the web only, keeping the tab visible, attachment download settings and voice transcripts.
 - [Privacy](https://teamsexport.com/privacy/): no server, no account, no analytics; your export stays in your browser and your Downloads folder.
+- [Export a Teams chat to PDF](https://teamsexport.com/export-teams-chat-to-pdf/): export the chat as HTML, open it in Chrome, then Print and Save as PDF.
+- [Export a personal Teams chat](https://teamsexport.com/export-personal-teams-chat/): steps for personal Teams at teams.live.com, including Fast export for long chats.
+- [What is in Microsoft's Teams export file](https://teamsexport.com/microsoft-teams-chat-export-file/): the .tar archive of a personal account export and how it differs from Wholethread.
 - [Chrome Web Store listing](https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn): install Wholethread for Chrome.

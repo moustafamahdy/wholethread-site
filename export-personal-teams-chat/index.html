@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export a Personal Teams Chat (teams.live.com) | Wholethread</title>
+<meta name="description" content="Export a personal Microsoft Teams chat at teams.live.com to HTML, text or JSON with the Wholethread Chrome extension, including Fast export for long chats.">
+<link rel="canonical" href="https://teamsexport.com/export-personal-teams-chat/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-48.png">
+<link rel="apple-touch-icon" href="../icons/icon128.png">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Wholethread">
+<meta property="og:title" content="Export a Personal Teams Chat (teams.live.com) | Wholethread">
+<meta property="og:description" content="Export a personal Microsoft Teams chat at teams.live.com to HTML, text or JSON with the Wholethread Chrome extension, including Fast export for long chats.">
+<meta property="og:url" content="https://teamsexport.com/export-personal-teams-chat/">
+<meta property="og:image" content="https://teamsexport.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wholethread: export a Microsoft Teams chat to JSON, HTML or plain text">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Export a Personal Teams Chat (teams.live.com) | Wholethread">
+<meta name="twitter:description" content="Export a personal Microsoft Teams chat at teams.live.com to HTML, text or JSON with the Wholethread Chrome extension, including Fast export for long chats.">
+<meta name="twitter:image" content="https://teamsexport.com/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "How do I export a personal Teams chat?",
+  "description": "Export a personal Microsoft Teams chat at teams.live.com to HTML, text or JSON with the Wholethread Chrome extension, including Fast export for long chats.",
+  "url": "https://teamsexport.com/export-personal-teams-chat/",
+  "mainEntityOfPage": "https://teamsexport.com/export-personal-teams-chat/",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "image": "https://teamsexport.com/og.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Wholethread",
+    "url": "https://teamsexport.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Wholethread",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome",
+    "url": "https://teamsexport.com/",
+    "downloadUrl": "https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn"
+  }
+}
+</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<a class="brand" href="../"><img src="../icons/icon48.png" width="32" height="32" alt="">Wholethread</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../">Home</a></li>
+<li><a href="../support/">Support</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main>
+<div class="wrap">
+<h1>How do I export a personal Teams chat?</h1>
+<p class="lead">Open the chat in Teams on the web at teams.live.com, then press Export Chat in the Wholethread panel. You get that one chat as HTML, plain text or JSON in your Downloads folder.</p>
+<p>Wholethread works with personal Teams at teams.live.com and with Teams at teams.microsoft.com. The Teams desktop app is not supported.</p>
+
+<h2>Steps</h2>
+<ol>
+<li>Add Wholethread from the Chrome Web Store with the button at the end of this page.</li>
+<li>Open teams.live.com in Chrome and open the chat you want. It can be a one-to-one or a group chat.</li>
+<li>In the Wholethread panel, pick a format: JSON, HTML or plain text.</li>
+<li>Choose how much to export: everything, the last N days, or a From and To date.</li>
+<li>Press Export Chat and keep the Teams tab visible while it runs.</li>
+<li>Find the file in your Downloads folder.</li>
+</ol>
+<figure class="shot support-shot">
+<img src="../img/teams-chat-export-panel-1x.png" srcset="../img/teams-chat-export-panel-1x.png 1x, ../img/teams-chat-export-panel.png 2x" width="1280" height="800" loading="lazy" alt="The Wholethread export panel open beside a chat: export format set to HTML, a Fast export checkbox, date range choices Everything, Last N days and Custom, and an Export Chat button.">
+</figure>
+
+<h2>Fast export for long chats</h2>
+<p>Fast export is a checkbox, off by default, and it works on personal Teams only. Instead of scrolling the page, the extension asks Teams' own chat service for the messages of the chat you have open, so long chats finish in minutes. Under Fast export you can also tick "Download images" and "Transcribe voice messages". Those requests go from your browser to Microsoft's media host (asm.skype.com), using your own Teams cookies. Documents and videos need a normal export, and voice audio is not saved.</p>
+<p>To get Teams to share its session, it may briefly open one chat you have already read and return to your chat. If no such chat is in view, it asks you to click another chat. The <a href="../privacy/">privacy policy</a> describes the requests it makes. Nothing is sent to us or to anyone other than Microsoft.</p>
+
+<h2>Files and voice messages</h2>
+<p>Both are optional. Shared files and images are downloaded into a folder beside the export, at <code>Downloads/TeamsExport_&lt;chat&gt;_&lt;date&gt;/attachments</code>. For voice messages, Wholethread copies the transcript that Teams shows, where Teams provides one. It does not do its own speech recognition.</p>
+
+<h2>Later runs</h2>
+<p>Run it again later and Wholethread can add only the messages that are new since the last export.</p>
+
+<h2>Microsoft's own export for a personal account</h2>
+<p>A personal account can also request an export from Microsoft at teams.live.com/dataexport. It covers the whole account, not one chat. In our test on 23 November 2026 there was no choice of chat or dates, and it took about an hour. Read <a href="../microsoft-teams-chat-export-file/">what is in Microsoft's export file</a>.</p>
+<p>For a work or school account, an admin has to run an eDiscovery export.</p>
+
+<h2>What it does not do</h2>
+<ul>
+<li>It works on Teams on the web only. The desktop app is not supported.</li>
+<li>Teams must stay open in a visible browser tab while an export runs.</li>
+</ul>
+
+<h2>Is it private?</h2>
+<p>Yes. There is no server of ours, no account and no analytics. A normal export makes no network requests.</p>
+<p>More guides: <a href="../export-teams-chat-to-pdf/">export a Teams chat to PDF</a> and <a href="../">the Wholethread home page</a>.</p>
+<p class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-personal">Add Wholethread to Chrome</a></p>
+</div>
+</main>
+<footer class="site">
+<div class="wrap">
+<p>Wholethread is not affiliated with or endorsed by Microsoft. Microsoft Teams is a trademark of the Microsoft group of companies.</p>
+<p>Guides: <a href="../export-teams-chat-to-pdf/">Export a Teams chat to PDF</a> &middot; <a href="../export-personal-teams-chat/">Export a personal Teams chat</a> &middot; <a href="../microsoft-teams-chat-export-file/">Microsoft's Teams export file</a></p>
+<p><a href="../privacy/">Privacy policy</a> &middot; <a href="../support/">Support</a> &middot; <a href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-personal">Chrome Web Store</a></p>
+</div>
+</footer>
+</body>
+</html>

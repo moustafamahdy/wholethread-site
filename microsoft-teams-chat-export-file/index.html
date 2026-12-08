@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is in Microsoft's Teams Export File? | Wholethread</title>
+<meta name="description" content="What Microsoft's own Teams export contains: one .tar archive with messages.json for the whole account, links instead of media, and how it differs from Wholethread.">
+<link rel="canonical" href="https://teamsexport.com/microsoft-teams-chat-export-file/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-48.png">
+<link rel="apple-touch-icon" href="../icons/icon128.png">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Wholethread">
+<meta property="og:title" content="What Is in Microsoft's Teams Export File? | Wholethread">
+<meta property="og:description" content="What Microsoft's own Teams export contains: one .tar archive with messages.json for the whole account, links instead of media, and how it differs from Wholethread.">
+<meta property="og:url" content="https://teamsexport.com/microsoft-teams-chat-export-file/">
+<meta property="og:image" content="https://teamsexport.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wholethread: export a Microsoft Teams chat to JSON, HTML or plain text">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Is in Microsoft's Teams Export File? | Wholethread">
+<meta name="twitter:description" content="What Microsoft's own Teams export contains: one .tar archive with messages.json for the whole account, links instead of media, and how it differs from Wholethread.">
+<meta name="twitter:image" content="https://teamsexport.com/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "What is in Microsoft's Teams export file, and how do I read it?",
+  "description": "What Microsoft's own Teams export contains: one .tar archive with messages.json for the whole account, links instead of media, and how it differs from Wholethread.",
+  "url": "https://teamsexport.com/microsoft-teams-chat-export-file/",
+  "mainEntityOfPage": "https://teamsexport.com/microsoft-teams-chat-export-file/",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "image": "https://teamsexport.com/og.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Wholethread",
+    "url": "https://teamsexport.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Wholethread",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome",
+    "url": "https://teamsexport.com/",
+    "downloadUrl": "https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn"
+  }
+}
+</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<a class="brand" href="../"><img src="../icons/icon48.png" width="32" height="32" alt="">Wholethread</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../">Home</a></li>
+<li><a href="../support/">Support</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main>
+<div class="wrap">
+<h1>What is in Microsoft's Teams export file, and how do I read it?</h1>
+<p class="lead">Microsoft's own export of a personal Teams account is one <code>.tar</code> archive of JSON files for the whole account. The chats are in <code>messages.json</code>. There is no way to pick one chat or a date range.</p>
+<p>This is what we found when we ran it on 23 November 2026. Microsoft may change it.</p>
+
+<h2>How do I get the file?</h2>
+<ol>
+<li>Request the export at teams.live.com/dataexport.</li>
+<li>Wait. In our test it took about an hour from request to download.</li>
+<li>Download the archive and unpack the <code>.tar</code> file.</li>
+<li>Open <code>messages.json</code> in a text editor or load it in a script.</li>
+</ol>
+
+<h2>What is in the file?</h2>
+<ul>
+<li>One archive for the whole account, with <code>messages.json</code>, <code>invites.json</code> and <code>endpoints.json</code> inside.</li>
+<li>Files, voice messages and video appear only as links in the chat export. Media is a separate request, which we have not tested.</li>
+<li>Voice messages come without a transcript.</li>
+<li>Deleted messages come out empty.</li>
+<li>Quotes and edits are kept.</li>
+</ul>
+
+<h2>What it does not give you</h2>
+<ul>
+<li>A single chat. Every chat in the account is in the one archive.</li>
+<li>A date range. There is no filter for chat or dates.</li>
+<li>A page you can read. The messages are JSON, not HTML.</li>
+</ul>
+<p>For work or school accounts, an admin has to run an eDiscovery export instead.</p>
+
+<h2>What this means in practice</h2>
+<p>If you want the messages of one conversation, you must find them inside a file that holds every chat in the account. If you want the shared files, the export gives you links, so you need a separate step for the media itself.</p>
+
+<h2>When Wholethread fits better</h2>
+<p>Wholethread saves the one chat you have open, as HTML to read, plain text to search or JSON for scripts. You can limit it to the last N days or a From and To date, and it can download shared files and images and save the transcript Teams provides for voice messages.</p>
+<figure class="shot support-shot">
+<img src="../img/teams-chat-export-formats-1x.png" srcset="../img/teams-chat-export-formats-1x.png 1x, ../img/teams-chat-export-formats.png 2x" width="1280" height="800" loading="lazy" alt="The same exported chat shown three ways: as a styled HTML page, as plain text and as JSON, each with sender, time and message text.">
+</figure>
+<p>Use Microsoft's export for a backup of the whole account. Use Wholethread for one conversation you want to read, search or hand to someone. The <a href="../">home page</a> has the full comparison.</p>
+<p>Wholethread has no server of ours, no account and no analytics, and a normal export makes no network requests. It works on Teams on the web only, so keep the Teams tab visible while it runs.</p>
+<p>More guides: <a href="../export-personal-teams-chat/">export a personal Teams chat</a> and <a href="../export-teams-chat-to-pdf/">export a Teams chat to PDF</a>.</p>
+<p class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-ms-export">Add Wholethread to Chrome</a></p>
+</div>
+</main>
+<footer class="site">
+<div class="wrap">
+<p>Wholethread is not affiliated with or endorsed by Microsoft. Microsoft Teams is a trademark of the Microsoft group of companies.</p>
+<p>Guides: <a href="../export-teams-chat-to-pdf/">Export a Teams chat to PDF</a> &middot; <a href="../export-personal-teams-chat/">Export a personal Teams chat</a> &middot; <a href="../microsoft-teams-chat-export-file/">Microsoft's Teams export file</a></p>
+<p><a href="../privacy/">Privacy policy</a> &middot; <a href="../support/">Support</a> &middot; <a href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-ms-export">Chrome Web Store</a></p>
+</div>
+</footer>
+</body>
+</html>
