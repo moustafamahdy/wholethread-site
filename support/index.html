@@ -55,9 +55,9 @@
 <h3>The export stops or pauses</h3>
 <p>Keep the Teams tab visible while an export runs. Teams does not load messages while its tab is hidden, so switching to another tab or minimising the window can stall the export. Bring the tab back to the front and the export can continue.</p>
 <h3>Attachments do not download</h3>
-<p>If Chrome is set to "Ask where to save each file", it asks you about every attachment and interrupts the export. Turn that setting off in Chrome under Settings, Downloads, then run the export again.</p>
+<p>If Chrome is set to "Ask where to save each file", it asks you about every attachment and interrupts the export. Turn that setting off in Chrome under Settings, Downloads, then run the export again. Fast export downloads images only, and only if you tick "Download images"; documents and videos need a normal export.</p>
 <h3>A voice message has no text</h3>
-<p>Wholethread copies the transcription that Teams itself provides for each voice message. It does not do its own speech recognition. If Teams has no transcript for a message, the export says so.</p>
+<p>Wholethread copies the transcription that Teams itself provides for each voice message. It does not do its own speech recognition. If Teams has no transcript for a message, the export says so. In Fast export, tick "Transcribe voice messages" to add Microsoft's transcripts; if the Teams tab's media session has expired, they are skipped until you reload the tab.</p>
 <h3>I am not sure the whole chat was exported</h3>
 <p>The completeness check in the export says whether the start of the chat was reached, and flags breaks in the crawl and long date gaps. Attachments and voice transcripts that could not be saved are counted separately. You can set a From and To date to export a smaller range, and a repeat run can add only new messages.</p>
 <figure class="shot support-shot">

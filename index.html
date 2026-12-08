@@ -142,13 +142,13 @@
 <li><strong>Files and images</strong>, downloaded into a folder beside the export.</li>
 <li><strong>Voice messages as text</strong>, where Teams provides a transcript.</li>
 <li><strong>Date range</strong>: everything, the last N days, or From and To dates. A repeat run adds only new messages.</li>
-<li><strong>Fast export</strong> (personal Teams): reads the chat from Teams' own chat service instead of scrolling, so long chats finish in minutes.</li>
+<li><strong>Fast export</strong> (personal Teams): reads the chat from Teams' own chat service instead of scrolling, so long chats finish in minutes. It can also download images and add Microsoft's voice transcripts.</li>
 </ul>
 </div>
 </div>
 
 <h2>Wholethread or Microsoft's own export?</h2>
-<p>Microsoft lets a personal account request an export of its Teams data. We ran it on 23 November 2026 and compared the result.</p>
+<p>Microsoft lets a personal account request an export of its Teams data. We ran it on 23 November 2026 and compared the result. <a href="microsoft-teams-chat-export-file/">What is in Microsoft's export file</a> has the details.</p>
 <div class="tablewrap reveal">
 <table>
 <thead>
@@ -194,7 +194,7 @@
 <li><strong>No analytics</strong></li>
 <li><strong>Files go to Downloads only</strong></li>
 </ul>
-<p>Everything happens in your browser. A normal export makes no network requests. Fast export, when you tick it, asks Microsoft Teams' own chat service for the open chat, using your own session. Nothing goes to us or to anyone else. Read the <a href="privacy/">privacy policy</a>.</p>
+<p>Everything happens in your browser. A normal export makes no network requests. Fast export, when you tick it, asks Microsoft Teams' own chat service for the open chat, using your own session. If you also tick "Download images" or "Transcribe voice messages" under Fast export, it requests those from Microsoft's media host (asm.skype.com) with the cookies your Teams session already has. Nothing goes to us or to anyone else. Read the <a href="privacy/">privacy policy</a>.</p>
 
 <h2>What does it not do?</h2>
 <ul>
@@ -238,19 +238,19 @@
 </details>
 <details>
 <summary>Can I export a Teams chat to a file I can read or search?</summary>
-<p>Yes. HTML opens in any browser, plain text opens in any editor, and JSON suits scripts and other tools. Exported messages keep their sender and time where Teams shows them.</p>
+<p>Yes. HTML opens in any browser, plain text opens in any editor, and JSON suits scripts and other tools. Exported messages keep their sender and time where Teams shows them. To get a PDF, see <a href="export-teams-chat-to-pdf/">how to export a Teams chat to PDF</a>.</p>
 </details>
 <details>
 <summary>Can I save Teams attachments and images too?</summary>
-<p>Yes, if you tick the option. Shared files and images are downloaded into a folder beside the export, at <code>Downloads/TeamsExport_&lt;chat&gt;_&lt;date&gt;/attachments</code>. The default limits are 500 MB per file and 1,000 MB per export, and you can change them in the panel. Attachments are not collected in a Fast export.</p>
+<p>Yes, if you tick the option. Shared files and images are downloaded into a folder beside the export, at <code>Downloads/TeamsExport_&lt;chat&gt;_&lt;date&gt;/attachments</code>. The default limits are 500 MB per file and 1,000 MB per export, and you can change them in the panel. Fast export can also download images, if you tick "Download images" under it. Documents and videos need a normal export.</p>
 </details>
 <details>
 <summary>Can I turn Teams voice messages into text?</summary>
-<p>Yes, where Teams provides a transcript. Wholethread copies the transcription that Teams shows for each voice message. It does not do its own speech recognition, and the export says so when Teams has no transcript. Voice transcripts are not collected in a Fast export.</p>
+<p>Yes, where Teams provides a transcript. Wholethread copies the transcription that Teams shows for each voice message. It does not do its own speech recognition, and the export says so when Teams has no transcript. Fast export can also add Microsoft's voice transcripts, if you tick "Transcribe voice messages" under it. Voice audio is not saved.</p>
 </details>
 <details>
 <summary>What is Fast export?</summary>
-<p>An optional checkbox, off by default, for personal Teams at teams.live.com. Instead of scrolling the page, the extension asks Teams' own chat service for the messages of the chat you have open, so long chats finish in minutes. The <a href="privacy/">privacy policy</a> describes the requests it makes.</p>
+<p>An optional checkbox, off by default, for personal Teams at teams.live.com. Instead of scrolling the page, the extension asks Teams' own chat service for the messages of the chat you have open, so long chats finish in minutes. Under Fast export you can also tick "Download images" and "Transcribe voice messages"; those come from Microsoft's media host (asm.skype.com), and documents and videos need a normal export. The <a href="privacy/">privacy policy</a> describes the requests it makes. See also <a href="export-personal-teams-chat/">how to export a personal Teams chat</a>.</p>
 </details>
 <details>
 <summary>Does it work with the Teams desktop app?</summary>
@@ -266,7 +266,7 @@
 </details>
 <details>
 <summary>Does my chat leave my computer?</summary>
-<p>No. The extension has no server of ours and sends your conversation nowhere. A normal export makes no network requests; Fast export sends read-only requests from your browser to Microsoft Teams' own chat service. The export goes to your Downloads folder only.</p>
+<p>No. The extension has no server of ours and sends your conversation nowhere. A normal export makes no network requests; Fast export sends read-only requests from your browser to Microsoft Teams' own chat service and, if you tick "Download images" or "Transcribe voice messages" under it, to Microsoft's media host (asm.skype.com). The export goes to your Downloads folder only.</p>
 </details>
 <details>
 <summary>How much does it cost?</summary>
@@ -283,6 +283,7 @@
 <footer class="site">
 <div class="wrap wide">
 <p>Wholethread is not affiliated with or endorsed by Microsoft. Microsoft Teams is a trademark of the Microsoft group of companies.</p>
+<p>Guides: <a href="export-teams-chat-to-pdf/">Teams chat to PDF</a> &middot; <a href="export-personal-teams-chat/">Personal Teams chat</a> &middot; <a href="microsoft-teams-chat-export-file/">Microsoft's Teams export file</a></p>
 <p><a href="privacy/">Privacy policy</a> &middot; <a href="support/">Support</a> &middot; <a href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=home-footer">Chrome Web Store</a></p>
 </div>
 </footer>

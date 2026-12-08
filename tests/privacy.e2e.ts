@@ -15,6 +15,12 @@ describe('privacy policy', { tags: ['privacy'] }, () => {
     await expect(screen.getByText('does not collect, transmit, or store your data', { exact: false })).toBeVisible();
   });
 
+  test('names the Microsoft media host in the Fast export section', async ({ app, screen }) => {
+    await app.open('/privacy/#fast-export-and-the-network');
+
+    await expect(screen.getByText('(*.asm.skype.com) for those images and voice transcripts', { exact: false })).toBeVisible();
+  });
+
   test('keeps "What it sends to us" collapsed until its heading is clicked', async ({ app, screen }) => {
     const heading = screen.getByRole('heading', 'What it sends to us');
     const body = screen.getByText(sendsToUs, { exact: false });
