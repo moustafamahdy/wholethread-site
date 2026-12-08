@@ -28,6 +28,12 @@ describe('guides index', { tags: ['guides'] }, () => {
     await expect(button).toHaveAttribute('href', /\?utm_source=teamsexport\.com&utm_medium=site&utm_campaign=guides-index$/);
   });
 
+  test('has its own title, not a guide page title', async ({ browser }) => {
+    const title = await browser.evaluate(() => document.title);
+
+    expect(title).toBe('Guides: Export and Save Microsoft Teams Chats | Wholethread');
+  });
+
   test('declares its own canonical URL', async ({ browser }) => {
     const canonical = await browser.evaluate(() => document.querySelector('link[rel="canonical"]')?.getAttribute('href'));
 
