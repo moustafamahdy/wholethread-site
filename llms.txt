@@ -2,7 +2,7 @@
 
 > Wholethread is a Chrome extension that exports a Microsoft Teams chat on the web to JSON, HTML or plain text, with files and voice transcripts. It runs entirely in your browser, with no server, no account and no analytics.
 
-- Works on Teams on the web only (teams.microsoft.com and teams.live.com). The Teams desktop app is not supported.
+- Works on personal Teams on the web at teams.live.com. The panel also loads at teams.microsoft.com, but work or school accounts are untested and it may not work there. The Teams desktop app is not supported.
 - Exports to JSON, HTML or plain text, saved to your Downloads folder.
 - Optional: download shared files and images, and save the transcript Teams provides for voice messages. Fast export (personal Teams) can also download images and add Microsoft's voice transcripts, if you tick those options; those requests go to Microsoft's media host (asm.skype.com). Documents and videos need a normal export, and voice audio is not saved.
 - Reports a completeness check, and lets you choose a From and To date or add only new messages on a repeat run.
