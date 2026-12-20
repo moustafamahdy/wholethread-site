@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teams Chat Export Stops or Stalls | Wholethread</title>
+<meta name="description" content="Why a Teams chat export pauses or stops, and what to do: keep the tab visible, stay on the chat, turn off the save prompt, retry.">
+<link rel="canonical" href="https://teamsexport.com/teams-chat-export-stops-halfway/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-48.png">
+<link rel="apple-touch-icon" href="../icons/icon128.png">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Wholethread">
+<meta property="og:title" content="Teams Chat Export Stops or Stalls | Wholethread">
+<meta property="og:description" content="Why a Teams chat export pauses or stops, and what to do: keep the tab visible, stay on the chat, turn off the save prompt, retry.">
+<meta property="og:url" content="https://teamsexport.com/teams-chat-export-stops-halfway/">
+<meta property="og:image" content="https://teamsexport.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wholethread: export a Microsoft Teams chat to JSON, HTML or plain text">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Teams Chat Export Stops or Stalls | Wholethread">
+<meta name="twitter:description" content="Why a Teams chat export pauses or stops, and what to do: keep the tab visible, stay on the chat, turn off the save prompt, retry.">
+<meta name="twitter:image" content="https://teamsexport.com/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Why does my Teams chat export stop halfway?",
+  "description": "Why a Teams chat export pauses or stops, and what to do: keep the tab visible, stay on the chat, turn off the save prompt, retry.",
+  "url": "https://teamsexport.com/teams-chat-export-stops-halfway/",
+  "mainEntityOfPage": "https://teamsexport.com/teams-chat-export-stops-halfway/",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "image": "https://teamsexport.com/og.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Wholethread",
+    "url": "https://teamsexport.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Wholethread",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome",
+    "url": "https://teamsexport.com/",
+    "downloadUrl": "https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn"
+  }
+}
+</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<a class="brand" href="../"><img src="../icons/icon48.png" width="32" height="32" alt="">Wholethread</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../">Home</a></li>
+<li><a href="../support/">Support</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main>
+<div class="wrap">
+<h1>Why does my Teams chat export stop halfway?</h1>
+<p class="lead">Most often the Teams tab was hidden. Teams loads nothing while its tab is hidden, so switching to another tab or minimising the window can stall an export. Bring the Teams tab back to the front. The panel says "Keep this tab visible while exporting" for this reason, and the file records how long the tab was hidden.</p>
+<h2>Things to check</h2>
+<ol>
+<li>Keep the Teams tab visible. Do not minimise the window.</li>
+<li>Stay on the chat. If you open another chat, the panel pauses with "you switched chats" and waits for you to go back. After five minutes away the run ends.</li>
+<li>Turn off the Chrome setting "Ask where to save each file before downloading" under Settings, Downloads. A long run saves numbered part-files, and a save prompt that you miss or cancel can lose one.</li>
+<li>Reload the Teams tab if the Wholethread panel does not appear. It works on personal Teams on the web at teams.live.com. The panel also loads at teams.microsoft.com, but work or school accounts are untested. The desktop app is not supported.</li>
+<li>Do not reload or update the extension during a run. If you do, the page may still write the file, but the panel cannot check that it arrived. It then says so, keeps the part-files and does not move the "new messages only" position. Check Downloads, reload the Teams tab and run again.</li>
+</ol>
+<h2>Long chats</h2>
+<p>A normal export reads the page by scrolling, so a chat that goes back years takes a long time. One run also stops at 120 minutes, and the panel then reports a safety limit. Choose Last N days or a From date to give it less to collect. On personal Teams at teams.live.com you can tick Fast export, which reads the chat from Teams' own chat service instead of scrolling, so long chats finish in minutes. See <a href="../export-personal-teams-chat/">how to export a personal Teams chat</a>.</p>
+<h2>The manual way, without the extension</h2>
+<p>Copy the chat in sections: scroll up, select, copy, paste. It does not stall in the same way, but you have to stay and do it.</p>
+<h2>After a stop</h2>
+<p>Press Stop if you want to end a run yourself: it saves what it has collected so far. Then read the result card or the file header. It says whether the start of the chat was reached and lists long date gaps. If it was not, run the export again, or use a date range so there is less to collect.</p>
+<h2>If it still fails</h2>
+<p>Use the Support tab on the Chrome Web Store listing and describe what you clicked and what you expected. Do not paste the contents of your chats. See also <a href="../support/">support</a>.</p>
+<h2>Where does the chat go?</h2>
+<p>A normal export makes no network requests, and the file goes to your Downloads folder only. Fast export, which is optional and for personal Teams only, sends read-only requests from your browser to Microsoft. Nothing is sent to us or to anyone other than Microsoft. Read the <a href="../privacy/">privacy policy</a>.</p>
+<p>More guides: <a href="../check-teams-chat-export-is-complete/">check that a Teams chat export is complete</a>, <a href="../export-personal-teams-chat/">export a personal Teams chat</a> and <a href="../export-teams-chat-by-date-range/">export part of a Teams chat for a date range</a>. <a href="../guides/">All guides</a>.</p>
+<p class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-stalls">Add Wholethread to Chrome</a></p>
+</div>
+</main>
+<footer class="site">
+<div class="wrap">
+<p>Wholethread is not affiliated with or endorsed by Microsoft. Microsoft Teams is a trademark of the Microsoft group of companies.</p>
+<p>Guides: <a href="../export-teams-chat-to-pdf/">Export a Teams chat to PDF</a> &middot; <a href="../export-personal-teams-chat/">Export a personal Teams chat</a> &middot; <a href="../microsoft-teams-chat-export-file/">Microsoft's Teams export file</a></p>
+<p><a href="../privacy/">Privacy policy</a> &middot; <a href="../support/">Support</a> &middot; <a href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-stalls">Chrome Web Store</a></p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,5 +1,5 @@
 /**
- * Guides index page: heading, Store link campaign, canonical link, the three guide links and the way home.
+ * Guides index page: heading, Store link campaign, canonical link, all thirteen guide links and the way home.
  */
 import { describe, test } from '@e2e-dev/web';
 import { expect } from 'e2e';
@@ -9,6 +9,16 @@ const guides = [
   { text: 'How do I export a Teams chat to PDF?', path: '/export-teams-chat-to-pdf/' },
   { text: 'How do I export a personal Teams chat?', path: '/export-personal-teams-chat/' },
   { text: "What is in Microsoft's Teams export file, and how do I read it?", path: '/microsoft-teams-chat-export-file/' },
+  { text: 'How do I save a Teams chat as a text file?', path: '/export-teams-chat-to-text-file/' },
+  { text: 'How do I export a Teams group chat?', path: '/export-teams-group-chat/' },
+  { text: 'How do I download all the files and images from a Teams chat?', path: '/download-teams-chat-attachments-and-images/' },
+  { text: 'How do I get the text of a Teams voice message?', path: '/save-teams-voice-message-as-text/' },
+  { text: 'How do I export only part of a Teams chat, for a date range?', path: '/export-teams-chat-by-date-range/' },
+  { text: 'How do I export only the new messages in a Teams chat?', path: '/export-only-new-teams-messages/' },
+  { text: 'How can I tell whether my Teams chat export is complete?', path: '/check-teams-chat-export-is-complete/' },
+  { text: 'Why does my Teams chat export stop halfway?', path: '/teams-chat-export-stops-halfway/' },
+  { text: 'How do I export a Teams chat to JSON?', path: '/export-teams-chat-to-json/' },
+  { text: 'Can I export a Teams chat from the desktop app?', path: '/export-teams-chat-desktop-app/' },
 ];
 
 describe('guides index', { tags: ['guides'] }, () => {

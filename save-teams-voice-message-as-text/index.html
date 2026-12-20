@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get the Text of a Teams Voice Message | Wholethread</title>
+<meta name="description" content="Teams shows a transcript for some voice messages. Wholethread copies it into your chat export. How it works and what is missing.">
+<link rel="canonical" href="https://teamsexport.com/save-teams-voice-message-as-text/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-48.png">
+<link rel="apple-touch-icon" href="../icons/icon128.png">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Wholethread">
+<meta property="og:title" content="Get the Text of a Teams Voice Message | Wholethread">
+<meta property="og:description" content="Teams shows a transcript for some voice messages. Wholethread copies it into your chat export. How it works and what is missing.">
+<meta property="og:url" content="https://teamsexport.com/save-teams-voice-message-as-text/">
+<meta property="og:image" content="https://teamsexport.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wholethread: export a Microsoft Teams chat to JSON, HTML or plain text">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Get the Text of a Teams Voice Message | Wholethread">
+<meta name="twitter:description" content="Teams shows a transcript for some voice messages. Wholethread copies it into your chat export. How it works and what is missing.">
+<meta name="twitter:image" content="https://teamsexport.com/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "How do I get the text of a Teams voice message?",
+  "description": "Teams shows a transcript for some voice messages. Wholethread copies it into your chat export. How it works and what is missing.",
+  "url": "https://teamsexport.com/save-teams-voice-message-as-text/",
+  "mainEntityOfPage": "https://teamsexport.com/save-teams-voice-message-as-text/",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "image": "https://teamsexport.com/og.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Wholethread",
+    "url": "https://teamsexport.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Wholethread",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome",
+    "url": "https://teamsexport.com/",
+    "downloadUrl": "https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn"
+  }
+}
+</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<a class="brand" href="../"><img src="../icons/icon48.png" width="32" height="32" alt="">Wholethread</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../">Home</a></li>
+<li><a href="../support/">Support</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main>
+<div class="wrap">
+<h1>How do I get the text of a Teams voice message?</h1>
+<p class="lead">If Teams provides a transcript for a voice message, Wholethread copies that text into your chat export when you tick Transcribe voice messages. It does not do its own speech recognition, and the audio itself is not saved.</p>
+<p>Wholethread runs in Chrome on Teams on the web. It is supported on personal Teams at teams.live.com. Its panel also loads at teams.microsoft.com, but work or school accounts are untested and it may not work there. The Teams desktop app is not supported.</p>
+<h2>Steps</h2>
+<ol>
+<li>Add Wholethread from the Chrome Web Store with the button at the end of this page.</li>
+<li>Open the chat in Teams on the web.</li>
+<li>In the Wholethread panel, pick a format, then open More options and tick "Transcribe voice messages (much slower)".</li>
+<li>Press Export Chat and keep the tab visible. For each voice message the extension presses Teams' own View transcription button and copies the words Teams shows.</li>
+<li>Read the transcripts in the exported file, next to the messages around them.</li>
+</ol>
+<h2>Date ranges</h2>
+<p>If you set a To date, the exporter first scrolls through everything newer than it. Voice messages newer than the To date are skipped, and only those inside the range are transcribed.</p>
+<h2>Personal accounts and Fast export</h2>
+<p>With Fast export, for personal Teams only, the same checkbox is labelled "Transcribe voice messages" and adds Microsoft's transcripts. Those requests go from your browser to Microsoft's media host, using your own Teams session. If Teams does not let Wholethread read the transcripts that time, your messages are still exported and the panel says so. A normal export can still fetch them.</p>
+<h2>When there is no text</h2>
+<p>Some voice messages have no transcript in Teams. The file counts transcribed, unavailable and skipped voice messages, and Wholethread does not guess at the words. The text is only as good as the transcript Teams gives, so check an important message by listening to it.</p>
+<h2>The manual way, without the extension</h2>
+<p>Open the voice message in Teams and use its View transcription option, where Teams offers one, then copy the text. Microsoft's own account export, described in <a href="../microsoft-teams-chat-export-file/">what is in Microsoft's Teams export file</a>, comes without voice transcripts, so it is no help here.</p>
+<h2>Limits</h2>
+<ul>
+<li>Voice audio is not saved.</li>
+<li>Teams must stay open in a visible tab, and the voice option is much slower than a plain export.</li>
+<li>The panel says that voice transcripts will become paid later, and that you will be told before that happens.</li>
+</ul>
+<h2>Where does the chat go?</h2>
+<p>A normal export makes no network requests, and the file goes to your Downloads folder only. Fast export, which is optional and for personal Teams only, sends read-only requests from your browser to Microsoft. Nothing is sent to us or to anyone other than Microsoft. Read the <a href="../privacy/">privacy policy</a>.</p>
+<p>More guides: <a href="../download-teams-chat-attachments-and-images/">download the files and images from a Teams chat</a>, <a href="../export-personal-teams-chat/">export a personal Teams chat</a> and <a href="../check-teams-chat-export-is-complete/">check that a Teams chat export is complete</a>. <a href="../guides/">All guides</a>.</p>
+<p class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-voice">Add Wholethread to Chrome</a></p>
+</div>
+</main>
+<footer class="site">
+<div class="wrap">
+<p>Wholethread is not affiliated with or endorsed by Microsoft. Microsoft Teams is a trademark of the Microsoft group of companies.</p>
+<p>Guides: <a href="../export-teams-chat-to-pdf/">Export a Teams chat to PDF</a> &middot; <a href="../export-personal-teams-chat/">Export a personal Teams chat</a> &middot; <a href="../microsoft-teams-chat-export-file/">Microsoft's Teams export file</a></p>
+<p><a href="../privacy/">Privacy policy</a> &middot; <a href="../support/">Support</a> &middot; <a href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-voice">Chrome Web Store</a></p>
+</div>
+</footer>
+</body>
+</html>

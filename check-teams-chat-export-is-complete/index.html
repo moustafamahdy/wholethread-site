@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is My Teams Chat Export Complete? | Wholethread</title>
+<meta name="description" content="How to tell whether an exported Teams chat reached the start of the conversation and has no gaps. What the completeness check reports.">
+<link rel="canonical" href="https://teamsexport.com/check-teams-chat-export-is-complete/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-48.png">
+<link rel="apple-touch-icon" href="../icons/icon128.png">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Wholethread">
+<meta property="og:title" content="Is My Teams Chat Export Complete? | Wholethread">
+<meta property="og:description" content="How to tell whether an exported Teams chat reached the start of the conversation and has no gaps. What the completeness check reports.">
+<meta property="og:url" content="https://teamsexport.com/check-teams-chat-export-is-complete/">
+<meta property="og:image" content="https://teamsexport.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wholethread: export a Microsoft Teams chat to JSON, HTML or plain text">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Is My Teams Chat Export Complete? | Wholethread">
+<meta name="twitter:description" content="How to tell whether an exported Teams chat reached the start of the conversation and has no gaps. What the completeness check reports.">
+<meta name="twitter:image" content="https://teamsexport.com/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "How can I tell whether my Teams chat export is complete?",
+  "description": "How to tell whether an exported Teams chat reached the start of the conversation and has no gaps. What the completeness check reports.",
+  "url": "https://teamsexport.com/check-teams-chat-export-is-complete/",
+  "mainEntityOfPage": "https://teamsexport.com/check-teams-chat-export-is-complete/",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "image": "https://teamsexport.com/og.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Wholethread",
+    "url": "https://teamsexport.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Wholethread",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome",
+    "url": "https://teamsexport.com/",
+    "downloadUrl": "https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn"
+  }
+}
+</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<a class="brand" href="../"><img src="../icons/icon48.png" width="32" height="32" alt="">Wholethread</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../">Home</a></li>
+<li><a href="../support/">Support</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main>
+<div class="wrap">
+<h1>How can I tell whether my Teams chat export is complete?</h1>
+<p class="lead">When a run ends, the panel shows a result card with a Completeness line, and the file repeats the answer in its header. It says whether the export reached the start of the chat and lists long date gaps. It is a check, not a proof, so read it before you rely on the file.</p>
+<h2>What the result card shows</h2>
+<ul>
+<li>File: whether Chrome confirmed the file was written.</li>
+<li>Window requested and Window delivered: the dates you asked for against the dates the file covers.</li>
+<li>Messages: how many were saved.</li>
+<li>Date gaps: stretches of 14 days or more with no messages, which can mean a quiet period or a missing stretch.</li>
+<li>Completeness: either Complete, or "Not confirmed" with the reason.</li>
+<li>Safety copies: the numbered part-files a long run saves and removes when the final file is confirmed.</li>
+</ul>
+<p>"Not confirmed" also covers a run that ends because Teams stopped sending older messages. That is how a finished export usually ends, but it looks the same as a pause, so the check will not claim it reached the start.</p>
+<h2>Where it is in the file</h2>
+<p>Plain text and HTML put the same facts in the header: coverage, incompleteness and each date gap. In JSON they are fields: isIncomplete, incompletenessReasons, scrollOutcome, coverage and dateGaps. Voice transcripts and attachments are counted separately from messages, so check those counts too.</p>
+<h2>Steps</h2>
+<ol>
+<li>Read the result card, or open the file and read its header.</li>
+<li>If it is not confirmed, run the export again with the Teams tab visible. Stay on the same chat.</li>
+<li>If it lists a long gap, look at the dates on either side of it in the chat. A holiday is a real gap. A missing week of an active chat is not.</li>
+<li>If you need only a recent part, choose Last N days or a From date, export that and check again.</li>
+</ol>
+<h2>The manual way, without the extension</h2>
+<p>Scroll to the first message and compare the oldest and newest dates with what you expect. Count the messages in a sample day. This is slow, and a person misses things, which is why the tool reports it for you.</p>
+<h2>What it cannot do</h2>
+<ul>
+<li>It cannot tell you about messages Teams never shows you. Wholethread saves what your own Teams tab shows.</li>
+<li>Deleted messages may be gone. In Microsoft's own account export, deleted messages come out empty.</li>
+<li>The panel says that the completeness check will become paid later, and that you will be told before that happens.</li>
+</ul>
+<p>For the account-wide archive Microsoft offers, see <a href="../microsoft-teams-chat-export-file/">what is in Microsoft's Teams export file</a>.</p>
+<h2>Where does the chat go?</h2>
+<p>A normal export makes no network requests, and the file goes to your Downloads folder only. Fast export, which is optional and for personal Teams only, sends read-only requests from your browser to Microsoft. Nothing is sent to us or to anyone other than Microsoft. Read the <a href="../privacy/">privacy policy</a>.</p>
+<p>More guides: <a href="../teams-chat-export-stops-halfway/">what to do when an export stops halfway</a>, <a href="../export-teams-chat-by-date-range/">export part of a Teams chat for a date range</a> and <a href="../microsoft-teams-chat-export-file/">what is in Microsoft's Teams export file</a>. <a href="../guides/">All guides</a>.</p>
+<p class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-completeness">Add Wholethread to Chrome</a></p>
+</div>
+</main>
+<footer class="site">
+<div class="wrap">
+<p>Wholethread is not affiliated with or endorsed by Microsoft. Microsoft Teams is a trademark of the Microsoft group of companies.</p>
+<p>Guides: <a href="../export-teams-chat-to-pdf/">Export a Teams chat to PDF</a> &middot; <a href="../export-personal-teams-chat/">Export a personal Teams chat</a> &middot; <a href="../microsoft-teams-chat-export-file/">Microsoft's Teams export file</a></p>
+<p><a href="../privacy/">Privacy policy</a> &middot; <a href="../support/">Support</a> &middot; <a href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-completeness">Chrome Web Store</a></p>
+</div>
+</footer>
+</body>
+</html>
