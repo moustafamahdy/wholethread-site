@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export a Teams Chat for a Date Range | Wholethread</title>
+<meta name="description" content="Export only the last N days or a From and To date of a Teams chat with Wholethread. Manual alternative and limits.">
+<link rel="canonical" href="https://teamsexport.com/export-teams-chat-by-date-range/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-48.png">
+<link rel="apple-touch-icon" href="../icons/icon128.png">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Wholethread">
+<meta property="og:title" content="Export a Teams Chat for a Date Range | Wholethread">
+<meta property="og:description" content="Export only the last N days or a From and To date of a Teams chat with Wholethread. Manual alternative and limits.">
+<meta property="og:url" content="https://teamsexport.com/export-teams-chat-by-date-range/">
+<meta property="og:image" content="https://teamsexport.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wholethread: export a Microsoft Teams chat to JSON, HTML or plain text">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Export a Teams Chat for a Date Range | Wholethread">
+<meta name="twitter:description" content="Export only the last N days or a From and To date of a Teams chat with Wholethread. Manual alternative and limits.">
+<meta name="twitter:image" content="https://teamsexport.com/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "How do I export only part of a Teams chat, for a date range?",
+  "description": "Export only the last N days or a From and To date of a Teams chat with Wholethread. Manual alternative and limits.",
+  "url": "https://teamsexport.com/export-teams-chat-by-date-range/",
+  "mainEntityOfPage": "https://teamsexport.com/export-teams-chat-by-date-range/",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "image": "https://teamsexport.com/og.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Wholethread",
+    "url": "https://teamsexport.com/"
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "Wholethread",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Chrome",
+    "url": "https://teamsexport.com/",
+    "downloadUrl": "https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn"
+  }
+}
+</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<a class="brand" href="../"><img src="../icons/icon48.png" width="32" height="32" alt="">Wholethread</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../">Home</a></li>
+<li><a href="../support/">Support</a></li>
+<li><a href="../privacy/">Privacy</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main>
+<div class="wrap">
+<h1>How do I export only part of a Teams chat, for a date range?</h1>
+<p class="lead">In the Wholethread panel, find Date range (your local days) and choose Last N days or Custom, then press Export Chat. Only that part of the chat is saved, and a From date also makes the run shorter.</p>
+<p>Wholethread runs in Chrome on Teams on the web. Its panel loads at teams.live.com (personal Teams) and at teams.microsoft.com (work or school). It is built around personal Teams, so on a work or school account your organisation's settings or Teams' page layout may stop it from working. The Teams desktop app is not supported.</p>
+<h2>The three choices</h2>
+<ul>
+<li>Everything: the whole chat, which is the default.</li>
+<li>Last N days: type a number from 1 to 365. The box is labelled "Days, counting today" and starts at 14, so 1 means today only.</li>
+<li>Custom: a From (oldest day) and a To (newest day). Leave From empty to go back to the start, or To empty to go up to the newest message. A From date and Only new messages since my last export cannot be used together, so the date wins.</li>
+</ul>
+<h2>Steps</h2>
+<ol>
+<li>Add Wholethread from the Chrome Web Store with the button at the end of this page.</li>
+<li>Open the chat in Teams on the web.</li>
+<li>Pick the format: HTML, Plain Text or JSON.</li>
+<li>Under Date range, pick your choice. The panel remembers the mode and the number of days for next time.</li>
+<li>Press Export Chat and keep the tab visible.</li>
+</ol>
+<h2>How the range is applied</h2>
+<p>Teams has no way to jump to a date. The exporter starts at the newest message and scrolls back. It stops once it has reached your From day, and it also trims anything older from the file. So a From date saves time. A To date does not: the exporter still scrolls through everything newer than it first, and the panel warns you of this. The result card shows the window you asked for and the window delivered.</p>
+<h2>The manual way, without the extension</h2>
+<p>Scroll to the first message you need, select down to the last one and copy it. Doing it by hand is the route that needs no extension. Microsoft's own export for a personal account has no choice of chat or dates, as we found when we ran it on 23 November 2026. See <a href="../microsoft-teams-chat-export-file/">what is in Microsoft's Teams export file</a>.</p>
+<h2>Limits</h2>
+<ul>
+<li>Teams must stay open in a visible tab while the export runs.</li>
+<li>Check the completeness result: it says whether the range was reached and lists date gaps of 14 days or more.</li>
+</ul>
+<h2>Where does the chat go?</h2>
+<p>A normal export makes no network requests, and the file goes to your Downloads folder only. Fast export, which is optional and for personal Teams only, sends read-only requests from your browser to Microsoft. Nothing is sent to us or to anyone other than Microsoft. Read the <a href="../privacy/">privacy policy</a>.</p>
+<p>More guides: <a href="../export-only-new-teams-messages/">export only the new messages in a Teams chat</a>, <a href="../check-teams-chat-export-is-complete/">check that a Teams chat export is complete</a> and <a href="../teams-chat-export-stops-halfway/">what to do when an export stops halfway</a>. <a href="../guides/">All guides</a>.</p>
+<p class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-date-range">Add Wholethread to Chrome</a></p>
+</div>
+</main>
+<footer class="site">
+<div class="wrap">
+<p>Wholethread is not affiliated with or endorsed by Microsoft. Microsoft Teams is a trademark of the Microsoft group of companies.</p>
+<p>Guides: <a href="../export-teams-chat-to-pdf/">Export a Teams chat to PDF</a> &middot; <a href="../export-personal-teams-chat/">Export a personal Teams chat</a> &middot; <a href="../microsoft-teams-chat-export-file/">Microsoft's Teams export file</a></p>
+<p><a href="../privacy/">Privacy policy</a> &middot; <a href="../support/">Support</a> &middot; <a href="https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn?utm_source=teamsexport.com&amp;utm_medium=site&amp;utm_campaign=guide-date-range">Chrome Web Store</a></p>
+</div>
+</footer>
+</body>
+</html>

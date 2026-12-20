@@ -18,4 +18,14 @@
 - [Export a Teams chat to PDF](https://teamsexport.com/export-teams-chat-to-pdf/): export the chat as HTML, open it in Chrome, then Print and Save as PDF.
 - [Export a personal Teams chat](https://teamsexport.com/export-personal-teams-chat/): steps for personal Teams at teams.live.com, including Fast export for long chats.
 - [What is in Microsoft's Teams export file](https://teamsexport.com/microsoft-teams-chat-export-file/): the .tar archive of a personal account export and how it differs from Wholethread.
+- [How do I save a Teams chat as a text file](https://teamsexport.com/export-teams-chat-to-text-file/): Export a Teams chat as plain text, sender and time on every message, with the manual way and its limits.
+- [How do I export a Teams group chat](https://teamsexport.com/export-teams-group-chat/): A group chat is exported the same way as a one-to-one chat, one chat at a time.
+- [How do I download all the files and images from a Teams chat](https://teamsexport.com/download-teams-chat-attachments-and-images/): Tick Download attachments to save shared files and images beside the export; folder, size limits and the manual way.
+- [How do I get the text of a Teams voice message](https://teamsexport.com/save-teams-voice-message-as-text/): Copies the transcript Teams provides for a voice message into the export; no speech recognition of its own, audio not saved.
+- [How do I export only part of a Teams chat, for a date range](https://teamsexport.com/export-teams-chat-by-date-range/): Export Everything, the last N days or a From and To date, and how the range is applied.
+- [How do I export only the new messages in a Teams chat](https://teamsexport.com/export-only-new-teams-messages/): A later run saves only the messages new since the last export, as a new file.
+- [How can I tell whether my Teams chat export is complete](https://teamsexport.com/check-teams-chat-export-is-complete/): What the result card and the file header report: window, date gaps and the completeness line.
+- [Why does my Teams chat export stop halfway](https://teamsexport.com/teams-chat-export-stops-halfway/): Why an export pauses or stops: hidden tab, switching chats, save prompt, the 120-minute limit.
+- [How do I export a Teams chat to JSON](https://teamsexport.com/export-teams-chat-to-json/): The JSON format: top-level fields, message fields and how it compares with Microsoft's own JSON.
+- [Can I export a Teams chat from the desktop app](https://teamsexport.com/export-teams-chat-desktop-app/): The desktop app is not supported; open the chat in Teams on the web in Chrome instead.
 - [Chrome Web Store listing](https://chromewebstore.google.com/detail/njbmphidffjmmobbdnebbeneedmhhljn): install Wholethread for Chrome.
